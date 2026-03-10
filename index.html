@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escuela Austriaca | Moneda y Ciclos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            500: '#0f766e',
+                            900: '#134e4a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <nav class="bg-white border-b border-gray-100 fixed w-full z-50 top-0 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#inicio" class="text-xl font-bold text-gray-900 tracking-tight">EA<span
+                            class="text-brand-500">.</span></a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#fundamentos"
+                        class="text-gray-500 hover:text-brand-500 px-3 py-2 text-sm font-medium transition-colors">Fundamentos</a>
+                    <a href="#ciclos"
+                        class="text-gray-500 hover:text-brand-500 px-3 py-2 text-sm font-medium transition-colors">Ciclos
+                        Económicos</a>
+                    <a href="#dinero"
+                        class="text-gray-500 hover:text-brand-500 px-3 py-2 text-sm font-medium transition-colors">Moneda
+                        y Cripto</a>
+                    <a href="#autores"
+                        class="text-gray-500 hover:text-brand-500 px-3 py-2 text-sm font-medium transition-colors">Autores</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-500 hover:text-gray-900 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#fundamentos"
+                    class="block text-gray-600 hover:text-brand-500 px-3 py-2 text-base font-medium">Fundamentos</a>
+                <a href="#ciclos"
+                    class="block text-gray-600 hover:text-brand-500 px-3 py-2 text-base font-medium">Ciclos
+                    Económicos</a>
+                <a href="#dinero"
+                    class="block text-gray-600 hover:text-brand-500 px-3 py-2 text-base font-medium">Moneda y Cripto</a>
+                <a href="#autores"
+                    class="block text-gray-600 hover:text-brand-500 px-3 py-2 text-base font-medium">Autores</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio"
+        class="pt-32 pb-20 md:pt-40 md:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col items-center text-center">
+        <span class="text-brand-500 font-semibold tracking-wider uppercase text-sm mb-4">Conocimiento en la
+            Sociedad</span>
+        <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-6 max-w-4xl">
+            Comprendiendo el Dinero, el Capital y los Ciclos Económicos
+        </h1>
+        <p class="text-lg md:text-xl text-gray-500 mb-10 max-w-2xl">
+            Una exploración profunda de la Escuela Austriaca de Economía: desde la desnacionalización del dinero de
+            Hayek hasta los retos monetarios contemporáneos.
+        </p>
+        <div class="flex space-x-4">
+            <a href="#fundamentos"
+                class="bg-gray-900 text-white px-6 py-3 rounded-md font-medium hover:bg-gray-800 transition-colors shadow-sm">Explorar
+                Teoría</a>
+            <a href="#dinero"
+                class="bg-white text-gray-900 border border-gray-200 px-6 py-3 rounded-md font-medium hover:bg-gray-50 transition-colors shadow-sm">Leer
+                sobre Cripto</a>
+        </div>
+    </header>
+
+    <section id="fundamentos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:justify-between gap-12">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">El Uso del Conocimiento y la Acción Humana</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        La Escuela Austriaca se distingue por su enfoque en el individualismo metodológico y la
+                        praxeología. Reconoce que el conocimiento en la sociedad está disperso y que los mercados actúan
+                        como procesos de descubrimiento dinámico.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        A diferencia de los modelos neoclásicos que asumen información perfecta, los autores austriacos
+                        enfatizan el papel del empresario y cómo la manipulación artificial de las tasas de interés
+                        distorsiona la estructura temporal de la producción.
+                    </p>
+                </div>
+                <div class="md:w-1/2 bg-gray-50 p-8 rounded-2xl border border-gray-100">
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 h-6 w-6 text-brand-500 mr-3">✦</span>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Subjetivismo del Valor</h3>
+                                <p class="text-sm text-gray-500 mt-1">El valor no es intrínseco a los bienes, sino que
+                                    es imputado por las mentes de los individuos.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 h-6 w-6 text-brand-500 mr-3">✦</span>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Estructura del Capital</h3>
+                                <p class="text-sm text-gray-500 mt-1">El capital es heterogéneo y requiere una
+                                    intrincada coordinación a lo largo del tiempo.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 h-6 w-6 text-brand-500 mr-3">✦</span>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Orden Espontáneo</h3>
+                                <p class="text-sm text-gray-500 mt-1">Instituciones complejas como el dinero o el
+                                    lenguaje surgen de la acción humana, no del diseño humano.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ciclos" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">La Teoría Austriaca del Ciclo Económico (ABCT)</h2>
+            <p class="text-gray-600 mb-12 text-lg">
+                Los auges artificiales y las recesiones inevitables son producto de la expansión crediticia sin respaldo
+                en ahorro real.
+            </p>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+                <div
+                    class="w-12 h-12 bg-brand-50 text-brand-500 rounded-lg flex items-center justify-center mb-6 text-xl font-bold">
+                    1</div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Expansión Crediticia</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Los bancos centrales o el sistema de reserva fraccionaria reducen los tipos de interés por debajo de
+                    su tasa natural, inyectando nuevo crédito (efecto Cantillon).
+                </p>
+            </div>
+            <div class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+                <div
+                    class="w-12 h-12 bg-brand-50 text-brand-500 rounded-lg flex items-center justify-center mb-6 text-xl font-bold">
+                    2</div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Malas Inversiones</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Los empresarios, engañados por el crédito barato, inician proyectos a largo plazo que no están
+                    justificados por las preferencias reales de ahorro de los consumidores.
+                </p>
+            </div>
+            <div class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+                <div
+                    class="w-12 h-12 bg-brand-50 text-brand-500 rounded-lg flex items-center justify-center mb-6 text-xl font-bold">
+                    3</div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">La Fase de Liquidación</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    La escasez de recursos reales se hace evidente. Las inversiones erróneas deben ser liquidadas en una
+                    recesión dolorosa pero necesaria para reajustar la economía.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="dinero" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:justify-between gap-16">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-6">Desnacionalización del Dinero y Criptomonedas</h2>
+                    <p class="text-slate-300 mb-6 leading-relaxed">
+                        En su visionaria obra de 1976, F.A. Hayek propuso la abolición del monopolio gubernamental sobre
+                        el dinero. Defendió que el mercado abierto debería dictar qué medios de intercambio son más
+                        sólidos mediante la libre competencia monetaria.
+                    </p>
+                    <p class="text-slate-300 leading-relaxed">
+                        Hoy en día, las tecnologías de libro mayor distribuido (Blockchain) y protocolos como Bitcoin
+                        están poniendo a prueba empíricamente las tesis de la Escuela Austriaca, debatiendo el papel del
+                        dinero fíat, las <em>Stablecoins</em> y la banca con reserva fraccionaria.
+                    </p>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                        <h4 class="font-semibold text-brand-500 mb-2">Monopolio Estatal</h4>
+                        <p class="text-sm text-slate-400">Inflación crónica e inestabilidad financiera impulsada por
+                            decisiones políticas.</p>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                        <h4 class="font-semibold text-brand-500 mb-2">Competencia Privada</h4>
+                        <p class="text-sm text-slate-400">Emisores compiten por mantener el valor de su moneda para
+                            atraer a los usuarios.</p>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                        <h4 class="font-semibold text-brand-500 mb-2">Reserva 100%</h4>
+                        <p class="text-sm text-slate-400">La eliminación del privilegio bancario de crear dinero de la
+                            nada mediante el crédito.</p>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                        <h4 class="font-semibold text-brand-500 mb-2">Revolución Cripto</h4>
+                        <p class="text-sm text-slate-400">Activos digitales descentralizados como alternativa resistente
+                            a la censura.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="autores" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12">Principales Exponentes</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="w-20 h-20 bg-gray-100 rounded-full mx-auto mb-4 border border-gray-200"></div>
+                    <h4 class="font-semibold text-gray-900">Carl Menger</h4>
+                    <p class="text-sm text-gray-500 mt-1">Fundador, Teoría Subjetiva del Valor</p>
+                </div>
+                <div>
+                    <div class="w-20 h-20 bg-gray-100 rounded-full mx-auto mb-4 border border-gray-200"></div>
+                    <h4 class="font-semibold text-gray-900">Ludwig von Mises</h4>
+                    <p class="text-sm text-gray-500 mt-1">Praxeología, Imposibilidad del Cálculo Socialista</p>
+                </div>
+                <div>
+                    <div class="w-20 h-20 bg-gray-100 rounded-full mx-auto mb-4 border border-gray-200"></div>
+                    <h4 class="font-semibold text-gray-900">F. A. Hayek</h4>
+                    <p class="text-sm text-gray-500 mt-1">Premio Nobel, Conocimiento Disperso</p>
+                </div>
+                <div>
+                    <div class="w-20 h-20 bg-gray-100 rounded-full mx-auto mb-4 border border-gray-200"></div>
+                    <h4 class="font-semibold text-gray-900">Jesús Huerta de Soto</h4>
+                    <p class="text-sm text-gray-500 mt-1">Eficiencia Dinámica, Crítica a la Reserva Fraccionaria</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-50 border-t border-gray-200 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:flex md:justify-between md:text-left">
+            <div class="mb-6 md:mb-0">
+                <a href="#inicio" class="text-xl font-bold text-gray-900 tracking-tight">EA<span
+                        class="text-brand-500">.</span></a>
+                <p class="text-sm text-gray-500 mt-2 max-w-xs mx-auto md:mx-0">
+                    Difundiendo las ideas de la libertad económica, la moneda sana y los mercados libres.
+                </p>
+            </div>
+            <div class="space-x-4 text-sm text-gray-500 flex items-center justify-center">
+                <a href="#" class="hover:text-brand-500 transition-colors">Artículos</a>
+                <a href="#" class="hover:text-brand-500 transition-colors">Bibliografía</a>
+                <a href="#" class="hover:text-brand-500 transition-colors">Contacto</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 text-center text-xs text-gray-400">
+            &copy; 2026 Escuela Austriaca. Construido con HTML, CSS puro y JS.
+        </div>
+    </footer>
+
+    <script>
+        // Lógica para el menú móvil
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Cerrar menú móvil al hacer click en un enlace
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+
+</html>
